@@ -1,5 +1,5 @@
 [project]
-name = "vsc-test"
+name = "reMarkable_sync"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
