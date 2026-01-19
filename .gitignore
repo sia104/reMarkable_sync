@@ -1,0 +1,17 @@
+# Environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data (keep raw data out of git)
+*.h5
+*.hdf5
+*.nxs
+*.tif
+*.tiff
+*.zip
